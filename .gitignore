@@ -8,3 +8,6 @@ compound-demo.svg
 
 # Local npm auth/registry config (Verdaccio token) — never commit.
 .npmrc
+
+# Graphify knowledge-graph artifacts — generated output, not source.
+graphify-out/
